@@ -13,4 +13,4 @@ Necmettin Erbakan Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisi
 TypeScript · JavaScript · Python · React · Next.js · NestJS · PostgreSQL · Prisma · Docker · YOLOv8 · OpenCV
 
 **📫 İletişim**
-beyzatuncer898@gmail.com
+[LinkedIn](https://www.linkedin.com/in/beyzanur-tuncer7) · [GitHub](https://github.com/beyzatuncer7) · beyzatuncer898@gmail.com
