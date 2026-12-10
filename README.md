@@ -5,7 +5,7 @@ Necmettin Erbakan Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisi
 **🦷 Projeler**
 - **[ClinicCRM](https://github.com/zeynep-tuna/clinic-crm)**: Diş klinikleri için rol tabanlı (Admin, Sekreter, Doktor) yönetim sistemi. Hasta, randevu, ödeme, onam formu, tedavi planı, mesajlaşma ve röntgen modüllerini içeriyor.
   `Next.js` `TypeScript` `NestJS` `Prisma` `PostgreSQL` `Docker`
-- **Dental Röntgende Çürük Tespiti**: DENTEX veri setinde YOLOv8 ile çürük tespiti, klasik görüntü işleme ile çürük bölgesinin renklendirilmesi ve Gradio demosu.
+- **[Dental Röntgende Çürük Tespiti](https://github.com/beyzatuncer7/dental-caries-detection-yolov8)**: DENTEX veri setinde YOLOv8 ile çürük tespiti, klasik görüntü işleme ile çürük bölgesinin renklendirilmesi ve Gradio demosu.
   `Python` `YOLOv8` `OpenCV` `Gradio`
 - **TÜBİTAK 2209-B (başvuru aşamasında)**: Çürük tespit modelini ClinicCRM'e entegre eden, hekim onaylı klinik karar destek modülü.
 
